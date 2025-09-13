@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎨 GRANDMA'S FANTASTIC ART GALLERY 🎨</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Blinking Header -->
+    <header class="blinking-header">
+        <h1>🌟 WELCOME TO GRANDMA'S FANTASTIC ART GALLERY 🌟</h1>
+        <p class="subtitle">The BEST Art on the World Wide Web! Since 1995!</p>
+    </header>
+
+    <!-- Scrolling Banner -->
+    <div class="scrolling-banner">
+        <marquee behavior="scroll" direction="left" scrollamount="8">
+            🎨 SALE! SALE! SALE! ALL ART 50% OFF! (Except the really good ones) 🎨 BUY NOW! 🎨
+        </marquee>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="corny-nav">
+        <ul>
+            <li><a href="#home" class="nav-link">🏠 HOME</a></li>
+            <li><a href="#gallery" class="nav-link">🖼️ GALLERY</a></li>
+            <li><a href="#about" class="nav-link">👵 ABOUT GRANDMA</a></li>
+            <li><a href="#contact" class="nav-link">📞 CONTACT</a></li>
+            <li><a href="#cart" class="nav-link">🛒 CART (<span id="cart-count">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="rainbow-text">AMAZING ART FOR SALE!</h2>
+                <p class="hero-text">My dear grandchildren taught me how to use this computer thingy, and now I'm selling my beautiful paintings online! Each piece is made with love and a little bit of cat hair (it's free!).</p>
+                <button class="cta-button" onclick="scrollToGallery()">SHOP NOW! 🛒</button>
+            </div>
+            <div class="hero-image">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmY2NmNjIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIyNCIgZmlsbD0iIzAwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZHk9Ii4zZW0iPkFydCE8L3RleHQ+Cjwvc3ZnPg==" alt="Sample Art" class="sample-art">
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <h2 class="section-title">🎨 MY BEAUTIFUL ART COLLECTION 🎨</h2>
+            <div class="art-grid">
+                <!-- Art Piece 1 -->
+                <div class="art-card">
+                    <div class="art-image">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmY2NmNjIi8+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNzUiIHI9IjMwIiBmaWxsPSIjZmZmZjAwIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI5MCUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzAwMCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+U3Vuc2V0PC90ZXh0Pgo8L3N2Zz4=" alt="Sunset Painting">
+                    </div>
+                    <div class="art-info">
+                        <h3>Beautiful Sunset</h3>
+                        <p class="art-description">This is my favorite painting! I painted it while watching the sunset from my porch. The colors are so pretty, just like a rainbow! 🌈</p>
+                        <p class="art-price">$25.99 <span class="old-price">$51.98</span></p>
+                        <button class="add-to-cart" onclick="addToCart('sunset', 25.99)">Add to Cart! 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Art Piece 2 -->
+                <div class="art-card">
+                    <div class="art-image">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMDA2NmZmIi8+CiAgPHJlY3QgeD0iNTAiIHk9IjUwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjUwIiBmaWxsPSIjMDA4ODAwIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI5MCUiIGZvbnQtZmFtaWx5PSJzZXJpZiIgZm9udC1zaXplPSIxNCIgZmlsbD0iI2ZmZiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+TGFrZTwvdGV4dD4KPC9zdmc+" alt="Lake Painting">
+                    </div>
+                    <div class="art-info">
+                        <h3>Peaceful Lake</h3>
+                        <p class="art-description">This lake reminds me of when I was a young girl. So peaceful and blue, just like my eyes! The water looks so real, doesn't it? 💙</p>
+                        <p class="art-price">$19.99 <span class="old-price">$39.98</span></p>
+                        <button class="add-to-cart" onclick="addToCart('lake', 19.99)">Add to Cart! 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Art Piece 3 -->
+                <div class="art-card">
+                    <div class="art-image">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZjAwIi8+CiAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iNzUiIHI9IjQwIiBmaWxsPSIjZmZmZjAwIiBzdHJva2U9IiNmZjY2MDAiIHN0cm9rZS13aWR0aD0iNSIvPgogIDx0ZXh0IHg9IjUwJSIgeT0iOTAlIiBmb250LWZhbWlseT0ic2VyaWYiIGZvbnQtc2l6ZT0iMTQiIGZpbGw9IiMwMDAiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkZsb3dlcjwvdGV4dD4KPC9zdmc+" alt="Flower Painting">
+                    </div>
+                    <div class="art-info">
+                        <h3>Pretty Flower</h3>
+                        <p class="art-description">I painted this flower for my garden! It's so bright and cheerful, just like my personality! This one took me three whole days! 🌻</p>
+                        <p class="art-price">$15.99 <span class="old-price">$31.98</span></p>
+                        <button class="add-to-cart" onclick="addToCart('flower', 15.99)">Add to Cart! 🛒</button>
+                    </div>
+                </div>
+
+                <!-- Art Piece 4 -->
+                <div class="art-card">
+                    <div class="art-image">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjE1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjODAwMDgwIi8+CiAgPHJlY3QgeD0iNzAiIHk9IjQwIiB3aWR0aD0iNjAiIGhlaWdodD0iODAiIGZpbGw9IiNmZmZmZmYiLz4KICA8Y2lyY2xlIGN4PSIxMDAiIGN5PSI2MCIgcj0iMTAiIGZpbGw9IiNmZmYwMDAiLz4KICA8dGV4dCB4PSI1MCUiIHk9IjkwJSIgZm9udC1mYW1pbHk9InNlcmlmIiBmb250LXNpemU9IjE0IiBmaWxsPSIjZmZmIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5Ib3VzZTwvdGV4dD4KPC9zdmc+" alt="House Painting">
+                    </div>
+                    <div class="art-info">
+                        <h3>Cozy House</h3>
+                        <p class="art-description">This is my dream house! It has a yellow door and everything! I wish I could live in a house this pretty. Maybe one day! 🏠</p>
+                        <p class="art-price">$22.99 <span class="old-price">$45.98</span></p>
+                        <button class="add-to-cart" onclick="addToCart('house', 22.99)">Add to Cart! 🛒</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title">👵 ABOUT GRANDMA 👵</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello there, dear! I'm Grandma Martha, and I've been painting for over 50 years! My grandchildren said I should put my art on the "internet" so people from all over the world can see my beautiful paintings.</p>
+                    <p>I paint with my heart and soul, and sometimes I get a little paint on my apron (but that's okay, it washes out!). Each painting is special to me, and I hope they bring joy to your home too!</p>
+                    <p>I live with my cat Whiskers and my 12 grandchildren (they visit on weekends). When I'm not painting, I like to bake cookies and watch my stories on TV!</p>
+                </div>
+                <div class="about-image">
+                    <div class="grandma-avatar">👵</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title">📞 CONTACT GRANDMA 📞</h2>
+            <div class="contact-info">
+                <p>📧 Email: grandma.martha@aol.com</p>
+                <p>📞 Phone: (555) 123-GRANDMA</p>
+                <p>🏠 Address: 123 Cookie Lane, Baking Town, USA 12345</p>
+                <p>⏰ Hours: Monday-Friday 9AM-5PM (when I'm not napping)</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="corny-footer">
+        <p>&copy; 2024 Grandma's Fantastic Art Gallery. All rights reserved! Made with love and a little bit of confusion about computers! 💕</p>
+        <div class="footer-links">
+            <a href="#">Privacy Policy</a> | 
+            <a href="#">Terms of Service</a> | 
+            <a href="#">Shipping Info</a> | 
+            <a href="#">Returns</a>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>🛒 Your Shopping Cart 🛒</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total">
+                <p>Total: $<span id="cart-total">0.00</span></p>
+                <button class="checkout-btn" onclick="checkout()">Checkout! 💳</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

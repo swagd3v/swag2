@@ -1,0 +1,530 @@
+/* Grandma's Fantastic Art Gallery - The Most Corny CSS Ever! */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Comic Neue', cursive, Arial, sans-serif;
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4, #feca57);
+    background-size: 400% 400%;
+    animation: gradientShift 8s ease infinite;
+    color: #333;
+    line-height: 1.6;
+}
+
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Blinking Header */
+.blinking-header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #ff0000, #ff8000, #ffff00, #80ff00, #00ff00, #00ff80, #00ffff, #0080ff, #0000ff, #8000ff, #ff00ff, #ff0080);
+    background-size: 200% 200%;
+    animation: rainbow 3s linear infinite;
+    border: 5px solid #000;
+    box-shadow: 0 0 20px #ff00ff;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+.blinking-header h1 {
+    font-size: 3em;
+    font-weight: bold;
+    text-shadow: 3px 3px 0px #fff, 6px 6px 0px #ff00ff;
+    animation: blink 1s infinite;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+@keyframes blink {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0.3; }
+}
+
+.subtitle {
+    font-size: 1.5em;
+    color: #fff;
+    text-shadow: 2px 2px 0px #000;
+    margin-top: 10px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-10px); }
+    60% { transform: translateY(-5px); }
+}
+
+/* Scrolling Banner */
+.scrolling-banner {
+    background: #ffff00;
+    border: 3px solid #ff0000;
+    overflow: hidden;
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #ff0000;
+    text-shadow: 1px 1px 0px #000;
+}
+
+/* Navigation */
+.corny-nav {
+    background: linear-gradient(90deg, #ff69b4, #ff1493, #ff69b4);
+    padding: 15px 0;
+    border-top: 3px solid #000;
+    border-bottom: 3px solid #000;
+}
+
+.corny-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.corny-nav a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.3em;
+    font-weight: bold;
+    padding: 10px 20px;
+    background: #000;
+    border: 2px solid #fff;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    text-shadow: 2px 2px 0px #ff00ff;
+    display: inline-block;
+    transform: rotate(-2deg);
+}
+
+.corny-nav a:hover {
+    background: #ff00ff;
+    color: #000;
+    transform: rotate(2deg) scale(1.1);
+    box-shadow: 0 0 15px #ff00ff;
+    animation: wiggle 0.5s ease-in-out;
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(2deg) scale(1.1); }
+    25% { transform: rotate(-2deg) scale(1.1); }
+    50% { transform: rotate(2deg) scale(1.1); }
+    75% { transform: rotate(-2deg) scale(1.1); }
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 40px 0;
+    padding: 30px;
+    background: linear-gradient(135deg, #ff9a9e, #fecfef, #fecfef);
+    border: 5px solid #ff00ff;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+.hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    text-shadow: 3px 3px 0px #fff;
+}
+
+.rainbow-text {
+    background: linear-gradient(90deg, #ff0000, #ff8000, #ffff00, #80ff00, #00ff00, #00ff80, #00ffff, #0080ff, #0000ff, #8000ff, #ff00ff, #ff0080);
+    background-size: 200% 200%;
+    animation: rainbow 3s linear infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.hero-text {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 1px 1px 0px #fff;
+}
+
+.cta-button {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: #fff;
+    border: 3px solid #000;
+    padding: 15px 30px;
+    font-size: 1.5em;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+.cta-button:hover {
+    background: linear-gradient(45deg, #4ecdc4, #ff6b6b);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff00ff;
+}
+
+.sample-art {
+    width: 300px;
+    height: 200px;
+    border: 5px solid #000;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ff00ff;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Gallery Section */
+.gallery {
+    margin: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #ff00ff;
+    text-shadow: 3px 3px 0px #fff, 6px 6px 0px #000;
+    text-transform: uppercase;
+    animation: rainbow 3s linear infinite;
+}
+
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.art-card {
+    background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    border: 4px solid #000;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    transform: rotate(-1deg);
+}
+
+.art-card:nth-child(even) {
+    transform: rotate(1deg);
+}
+
+.art-card:hover {
+    transform: rotate(0deg) scale(1.05);
+    box-shadow: 0 0 30px #ff00ff;
+    background: linear-gradient(135deg, #fab1a0, #ffeaa7);
+}
+
+.art-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border: 3px solid #000;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.art-info h3 {
+    font-size: 1.5em;
+    color: #ff00ff;
+    text-shadow: 2px 2px 0px #fff;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.art-description {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    color: #333;
+    text-shadow: 1px 1px 0px #fff;
+    line-height: 1.4;
+}
+
+.art-price {
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #ff0000;
+    text-shadow: 2px 2px 0px #fff;
+    margin-bottom: 15px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #666;
+    font-size: 0.9em;
+    margin-left: 10px;
+}
+
+.add-to-cart {
+    background: linear-gradient(45deg, #00b894, #00cec9);
+    color: #fff;
+    border: 2px solid #000;
+    padding: 10px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 0px #000;
+    transition: all 0.3s ease;
+}
+
+.add-to-cart:hover {
+    background: linear-gradient(45deg, #00cec9, #00b894);
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00b894;
+}
+
+/* About Section */
+.about {
+    margin: 60px 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #a8e6cf, #dcedc1);
+    border: 5px solid #ff00ff;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-text p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #333;
+    text-shadow: 1px 1px 0px #fff;
+    line-height: 1.6;
+}
+
+.grandma-avatar {
+    font-size: 8em;
+    text-align: center;
+    animation: wave 2s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(10deg); }
+    75% { transform: rotate(-10deg); }
+}
+
+/* Contact Section */
+.contact {
+    margin: 60px 0;
+    padding: 40px;
+    background: linear-gradient(135deg, #ffd3a5, #fd9853);
+    border: 5px solid #000;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 30px #ff00ff;
+}
+
+.contact-info p {
+    font-size: 1.3em;
+    margin-bottom: 15px;
+    color: #333;
+    text-shadow: 1px 1px 0px #fff;
+    font-weight: bold;
+}
+
+/* Footer */
+.corny-footer {
+    background: linear-gradient(90deg, #000, #333, #000);
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    border-top: 5px solid #ff00ff;
+}
+
+.corny-footer p {
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    text-shadow: 1px 1px 0px #ff00ff;
+}
+
+.footer-links a {
+    color: #ff00ff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    text-shadow: 1px 1px 0px #000;
+}
+
+.footer-links a:hover {
+    color: #fff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #ffeaa7, #fab1a0);
+    margin: 5% auto;
+    padding: 30px;
+    border: 5px solid #000;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 600px;
+    box-shadow: 0 0 50px #ff00ff;
+    position: relative;
+}
+
+.close {
+    color: #ff0000;
+    float: right;
+    font-size: 2em;
+    font-weight: bold;
+    cursor: pointer;
+    text-shadow: 2px 2px 0px #000;
+}
+
+.close:hover {
+    color: #000;
+    text-shadow: 2px 2px 0px #ff00ff;
+}
+
+#cart-items {
+    margin: 20px 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #fff;
+    margin: 10px 0;
+    border: 2px solid #000;
+    border-radius: 10px;
+}
+
+.cart-total {
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #ff0000;
+    text-shadow: 2px 2px 0px #fff;
+    margin-top: 20px;
+}
+
+.checkout-btn {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    color: #fff;
+    border: 3px solid #000;
+    padding: 15px 30px;
+    font-size: 1.3em;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 0px #000;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background: linear-gradient(45deg, #4ecdc4, #ff6b6b);
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #ff00ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .corny-nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .blinking-header h1 {
+        font-size: 2em;
+    }
+    
+    .section-title {
+        font-size: 2em;
+    }
+    
+    .art-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Extra Corny Animations */
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.art-card:hover .art-image img {
+    animation: spin 2s linear infinite;
+}
+
+/* Cursor Effects */
+body {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><text y="20" font-size="20">🎨</text></svg>'), auto;
+}
+
+button, a {
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><text y="20" font-size="20">👆</text></svg>'), pointer;
+}
